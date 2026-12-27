@@ -1,3 +1,5 @@
+> **Archived.** Built in October 2025 as a file-based task manager for Claude Code with specialised agents and verification steps. Claude Code added its own task management with dependency tracking in January 2026, which covers part of what this did. No longer maintained.
+
 # Claude Task Manager
 
 > Token-efficient, quality-driven task management framework for Claude Code with specialized AI agents
